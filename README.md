@@ -1,6 +1,6 @@
 # Safwan Aljafari | Systems & Network Engineer
 
-IT Support Specialist at King Saud University (Riyadh) with 1+ year of experience administering Active Directory, Group Policy, and Windows deployments across ~700 workstations. B.Sc. in Applied Network Systems Engineering.
+IT Support Specialist at King Saud University (Riyadh), administering Active Directory, Group Policy, and Windows deployments across ~700 workstations.. B.Sc. in Applied Network Systems Engineering.
 
 This repository documents my hands-on labs in systems administration, networking, and cloud. Every lab lists its real status, and nothing here is copied from my employer's environment.
 
