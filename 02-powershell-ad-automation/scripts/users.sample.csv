@@ -1,0 +1,3 @@
+GivenName,Surname,SamAccountName,OU,Password
+Ali,Test,ali.test,"OU=Staff,DC=lab,DC=local",ChangeMe!2026
+Sara,Test,sara.test,"OU=Staff,DC=lab,DC=local",ChangeMe!2026
