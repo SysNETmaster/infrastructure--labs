@@ -1,0 +1,11 @@
+*.pem
+*.key
+*.pfx
+*.tfstate
+*.tfstate.*
+.terraform/
+.env
+secrets*
+*.vhdx
+*.vmdk
+*.iso
